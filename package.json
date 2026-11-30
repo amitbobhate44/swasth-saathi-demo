@@ -1,0 +1,7 @@
+{
+  "name": "swasth-saathi-demo",
+  "version": "1.0.0",
+  "description": "Voice-first clinic token booking demo for India (Hindi, Marathi, English)",
+  "scripts": { "test": "node tests/engine.test.js", "start": "python3 -m http.server 8000" },
+  "license": "MIT"
+}
